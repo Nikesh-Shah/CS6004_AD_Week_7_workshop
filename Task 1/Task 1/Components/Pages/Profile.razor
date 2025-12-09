@@ -1,0 +1,23 @@
+﻿@page "/profile"
+<div class="main">
+<h2>Student Profile</h2>
+
+<div class="container">
+    <div class="img">
+        <img width="50px" height="60px" src="@photoPath" alt="Alternate Text" />
+    </div>
+    <div class="smallcon">
+        <h3>@studentName</h3>
+        <p><strong>Course: </strong>@courseName</p>
+        <p><strong>Year: </strong>@year</p>
+    </div>
+</div>
+</div>
+
+@code {
+    string photoPath = "/images/unnamed.webp";
+    string studentName = "Nikesh Shah";
+    string courseName = ".NET MAUI Hybrid Training";
+    int year = 2025;
+
+}
